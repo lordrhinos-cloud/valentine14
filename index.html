@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Valentine's Day 💖</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Lottie Script -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+            text-align: center;
+            color: #fff;
+        }
+
+        .container {
+            padding: 30px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        .card {
+            background: rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            margin: 20px auto;
+            max-width: 500px;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 25px;
+            margin: 10px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+
+        .btn1 { background: #ff4d6d; color: white; }
+        .btn2 { background: #ff85a2; color: white; }
+
+        button:hover {
+            transform: scale(1.1);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 12px;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>💖 Pesan Spesial Untuk Princess Bauuu 💖</h1>
+
+    <lottie-player 
+        src="https://lottie.host/80447387-d958-450a-994c-8f15d97033f6/9N64n0yY5o.json"  
+        background="transparent"  
+        speed="1"  
+        style="width: 250px; height: 250px;"  
+        loop autoplay>
+    </lottie-player>
+
+    <div class="card">
+        <h3>WOII BOTT!</h3>
+        <p>
+            gw cuman mau ngomong kalo lu tuhh bauu jadi lu harus mandi minimal sehari 5 kali yaa.
+        </p>
+    </div>
+
+    <div class="card">
+        <details>
+            <summary><b>Klik di sini untuk melihat alasan kenapa luu kerenn...</b></summary>
+            <ul style="list-style:none; padding:0;">
+                <li>☀️ Senyummu mencerahkan hariku</li>
+                <li>❤️ Kamu punya hati yang sangat baik</li>
+                <li>🌍 Dunia jadi lebih indah karena ada kamu</li>
+                <li>✨ Setiap momen bersamamu adalah favoritku</li>
+            </ul>
+        </details>
+    </div>
+
+    <h3>apakah keyya adalah budak mas ghoni?</h3>
+
+    <button class="btn1" onclick="jawabYa()">YA! 😍</button>
+    <button class="btn2" onclick="jawabYa()">Tentu Saja Ya! ✨</button>
+
+    <p id="response" class="hidden"></p>
+
+    <footer>
+        Dibuat dengan ❤️ menggunakan HTML, CSS & JS <br>
+        by : KING GHONI TAMPAN DAN MAPAN
+    </footer>
+</div>
+
+<script>
+function jawabYa() {
+    const response = document.getElementById("response");
+    response.classList.remove("hidden");
+    response.innerHTML = "💖 Yeay! Kamu membuat hari ini jadi yang terbaik! 💖";
+    document.body.style.background = "linear-gradient(135deg, #ff4d6d, #c9184a)";
+}
+</script>
+
+</body>
+</html>
